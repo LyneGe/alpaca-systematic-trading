@@ -1,0 +1,25 @@
+system:
+  name: Alpaca Multi-Asset Momentum Trading System
+  paper_trading_only: true
+  log_level: INFO
+universe:
+  tickers: [AAPL, MSFT, NVDA, AMZN, GOOG]
+strategy:
+  fast_sma: 20
+  slow_sma: 50
+  rsi_period: 14
+  rsi_buy_limit: 70
+  rsi_sell_limit: 30
+risk:
+  max_position_pct: 0.10
+  max_total_exposure_pct: 0.50
+  stop_loss_pct: 0.03
+  take_profit_pct: 0.06
+  max_daily_loss_pct: 0.02
+backtest:
+  initial_capital: 100000
+  lookback_days: 1825
+  slippage_bps: 2
+data:
+  demo_periods: 420
+  random_seed: 42

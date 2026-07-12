@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+logs/*.csv
+logs/*.log
+output/*.csv
+!logs/.gitkeep
+!output/.gitkeep
